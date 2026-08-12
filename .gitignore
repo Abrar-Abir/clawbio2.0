@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.clawbio-run/
+.pytest_cache/
+
+# Top-level design docs / scratch — not for the published repo
+/*.md
+!/README.md
+!/USAGE.md
